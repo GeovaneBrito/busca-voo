@@ -1,0 +1,74 @@
+{
+	"info": {
+		"_postman_id": "4da67964-b040-42be-bc70-659f131a3d93",
+		"name": "Busca Voo API",
+		"description": "Collection for testing and validating the Busca Voo autocomplete and flight matrix endpoints.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Autocomplete Airports",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/v1/airports?query=GRU",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"airports"
+					],
+					"query": [
+						{
+							"key": "query",
+							"value": "GRU"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Flight Matrix",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"originCode\": \"GRU\",\n  \"destinationCode\": \"MIA\",\n  \"baseDepartureDate\": \"2026-06-15\",\n  \"baseReturnDate\": \"2026-06-22\",\n  \"daysRange\": 3\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/v1/flights/matrix",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"flights",
+						"matrix"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,82 @@
+/* Estilos Globais da Busca de Voos em Matriz */
+:root {
+  --font-family: 'Outfit', sans-serif;
+
+  /* Modo Escuro (Default por padrão premium GEGE) */
+  --bg-header: #0c1033;
+  --bg-main: #060818;
+  --bg-sidebar: #0f1240;
+  --bg-card: #14184c;
+  --border-color: rgba(255, 255, 255, 0.08);
+
+  --text-primary: #ffffff;
+  --text-secondary: #a3a7cc;
+  --text-muted: #6f74a6;
+
+  --primary-gold: #d9a74a;
+  --primary-red: #ff334b;
+  --primary-red-hover: #e0283e;
+  --color-green: #00e676;
+  --color-green-dim: rgba(0, 230, 118, 0.1);
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
+
+/* Modo Claro */
+.light-theme {
+  --bg-header: #ffffff;
+  --bg-main: #f4f5fa;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --border-color: rgba(0, 0, 0, 0.08);
+
+  --text-primary: #12163b;
+  --text-secondary: #60648f;
+  --text-muted: #8e93be;
+
+  --primary-gold: #c29130;
+  --primary-red: #fa1616;
+  --primary-red-hover: #d60f0f;
+  --color-green: #00a84f;
+  --color-green-dim: rgba(0, 168, 79, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  height: 100vh;
+  overflow: hidden;
+  transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+/* Scrollbars Premium */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

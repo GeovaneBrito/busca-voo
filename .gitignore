@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+
+# IDEs and editors
+.idea/
+.vscode/mcp.json
+
+# Build directories
+backend/target/
+frontend/dist/
+frontend/.angular/
+
+# Node dependencies
+frontend/node_modules/
+
+# Local configuration overrides
+backend/src/main/resources/application-local.yml
